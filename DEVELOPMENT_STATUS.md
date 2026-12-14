@@ -1,0 +1,1 @@
+Tested local MVP. Initial checkpoint directory parsing failure fixed and retested. Resume restores weights and vocabulary with a fresh optimizer. No natural-caption corpus, PCA or GPU timing. Grayscale only. The local wheel was checked with shared dependencies due to low disk space.
